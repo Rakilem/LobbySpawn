@@ -1,0 +1,10 @@
+name: LobbySpawn
+main: com.rakilem.LobbySpawn
+version: 1.1.0
+api: ["1.0.0"]
+author: Rakilem
+
+commands:
+  setlobby:
+    description: Save your current location as the lobby
+    usage: /setlobby
